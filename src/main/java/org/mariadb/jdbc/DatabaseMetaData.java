@@ -30,7 +30,7 @@ import org.mariadb.jdbc.util.constants.ServerStatus;
 public class DatabaseMetaData implements java.sql.DatabaseMetaData {
 
   /** MariaDB driver name */
-  public static final String DRIVER_NAME = "MariaDB Connector/J";
+  public static final String DRIVER_NAME = "PKDB Connector/J";
 
   private final org.mariadb.jdbc.Connection connection;
   private final Configuration conf;

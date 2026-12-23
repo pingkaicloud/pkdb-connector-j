@@ -96,7 +96,7 @@ public final class HandshakeResponse implements ClientMessage {
     Writer tmpWriter = new Writer(null, 0, 0, null, null);
     tmpWriter.pos(0);
     writeStringLengthAscii(tmpWriter, _CLIENT_NAME);
-    writeStringLength(tmpWriter, "MariaDB Connector/J");
+    writeStringLength(tmpWriter, "PKDB Connector/J");
 
     writeStringLengthAscii(tmpWriter, _CLIENT_VERSION);
     writeStringLength(tmpWriter, VersionFactory.getInstance().getVersion());
